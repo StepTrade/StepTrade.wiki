@@ -1,1 +1,1 @@
-Welcome to the StepTrade wiki!
+Добро пожаловать на StepTrade!

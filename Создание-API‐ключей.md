@@ -49,7 +49,7 @@ API (от англ. **A**pplication **P**rogramming **I**nterface) - это ин
 <br/>
 
 10. Нажмите кнопку "Отправить".  
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/132a9e7f-3992-49c4-95ad-dad64274812a)  
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/23460b23-22c6-46be-883e-47ab12168ae6)  
 <br/>
 
 11. Пройдите проверку безопасности.  
@@ -67,7 +67,7 @@ API (от англ. **A**pplication **P**rogramming **I**nterface) - это ин
 <br/>
 
 14. Справа вверху нажмите "Создать подключение".  
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/9f7feb7c-9789-482f-a1de-6398cdbe611c)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/75b8b64c-7178-43d7-8e88-aa2d86fcb08d)
 <br/>
 
 15. Выберите биржу Bybit, введите название ключа (любое название) и скопируйте созданные API-ключи.  

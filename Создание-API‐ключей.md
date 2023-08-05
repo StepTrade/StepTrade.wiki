@@ -61,6 +61,14 @@ API ключ в API-key и API секрет в API-secret.
 16. В окне на котором отображаются созданные API-ключи, нажмите "Подтверждаю".  
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/8def2d28-2825-4cc7-873a-f8aed31301da)
 
+17. Готово! API-ключи созданы, добавлены на StepTrade и готовы к использованию.  
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/543042e0-1373-4765-8a5a-5daa6c8713d7)  
+***  
+<br/>
+<br/>
+## Обновление API-ключей на Bybit
+123
+
 
 
 

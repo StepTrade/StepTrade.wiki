@@ -71,7 +71,7 @@ API (от англ. **A**pplication **P**rogramming **I**nterface) - это ин
 <br/>
 
 15. Выберите биржу Bybit, введите название ключа (любое название) и скопируйте созданные API-ключи.  
-API ключ в API key и API секрет в Secret key. И нажмите кнопку "Создать".  
+API ключ в API key и API секрет в Secret key. И нажмите "Создать".  
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/51814853-0798-4946-af92-251dfafe04fe)
 <br/>
 

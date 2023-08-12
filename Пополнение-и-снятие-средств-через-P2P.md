@@ -223,7 +223,7 @@ P2P торговля — довольно безопасный инструме�
 21. Подтвердите, что Вы действительно получили оплату.  
 Поставьте галочку в "Я подтверждаю полное получение платежа".  
 Нажмите на "Подтвердить".  
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/d0f68da2-ad3a-4663-994c-3f5cf4663bca)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/05547941-05d1-4e1b-bb28-8d38ae7f2349)  
 <br/>
 
 22. Пройдите проверку безопасности.  
@@ -231,7 +231,7 @@ P2P торговля — довольно безопасный инструме�
 <br/>
 
 23. Готово! Вы успешно совершили обмен.  
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/9c3b9716-6cfa-4d66-a028-31fee3bc522b)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/9c3b9716-6cfa-4d66-a028-31fee3bc522b)  
 *USDT будут отправлены покупателю автоматически.*
 
 

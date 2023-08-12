@@ -207,7 +207,7 @@ P2P торговля — довольно безопасный инструме�
 
 19. Когда покупатель подтвердит оплату, то к этому моменту Вы уже должны были получить средства на Вашу банковскую карту.  
 Вы увидите следующий статус:  
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/014c2a9c-70ee-4aa8-830f-dafbbf49f164)  
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/1c58bb04-8556-4087-9a27-df68b6ff2d81)  
 А также сообщение в чате:  
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/07715d00-0a53-47b8-8dd2-5b1a17e0efa4)  
 **Будьте внимательны!** Само сообщение о том, что покупатель успешно осуществил оплату, может не являться действительностью.  
@@ -226,7 +226,13 @@ P2P торговля — довольно безопасный инструме�
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/d0f68da2-ad3a-4663-994c-3f5cf4663bca)
 <br/>
 
-22. 123
+22. Пройдите проверку безопасности.  
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/4a5168a2-3a08-4474-b5a8-103b75b85d93)  
+<br/>
+
+23. Готово! Вы успешно совершили обмен.  
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/9c3b9716-6cfa-4d66-a028-31fee3bc522b)
+*USDT будут отправлены покупателю автоматически.*
 
 
   

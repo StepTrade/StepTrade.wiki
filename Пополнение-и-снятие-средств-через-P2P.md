@@ -232,23 +232,10 @@ P2P торговля — довольно безопасный инструме�
 <br/>
 
 23. Пройдите проверку безопасности.  
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/4a5168a2-3a08-4474-b5a8-103b75b85d93)  
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/0c099c15-674f-4e2b-b88d-4ed7d5b273f5)  
 <br/>
 
 24. Готово! Вы успешно совершили обмен.  
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/9c3b9716-6cfa-4d66-a028-31fee3bc522b)  
-*USDT будут отправлены покупателю автоматически.*
-
-
-
-
-
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/cea22ed3-5131-4ad9-b857-f72f559638a7)
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/0c099c15-674f-4e2b-b88d-4ed7d5b273f5)
+*USDT будут отправлены покупателю автоматически.*  
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/3c2aba1f-1e35-452e-8e3e-fc219a2e08a9)
-
- 
-
- 
-
-
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/9c3b9716-6cfa-4d66-a028-31fee3bc522b)  

@@ -202,7 +202,7 @@ P2P торговля — довольно безопасный инструме�
 <br/>
 
 18. Покупателю дается 15 минут для совершения оплаты. Нужно немного подождать.  
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/e193f2d3-720d-4667-bfbf-38be010c8004)  
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/4304e1f4-32bb-484c-9b9d-f39d116b9565)  
 <br/>
 
 19. Когда покупатель подтвердит оплату, то к этому моменту Вы уже должны были получить средства на Вашу банковскую карту.  
@@ -234,7 +234,7 @@ P2P торговля — довольно безопасный инструме�
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/9c3b9716-6cfa-4d66-a028-31fee3bc522b)  
 *USDT будут отправлены покупателю автоматически.*
 
-![image](https://github.com/StepTrade/StepTrade/assets/141227957/4304e1f4-32bb-484c-9b9d-f39d116b9565)
+
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/b7077f83-ee46-48df-872b-7200122f73a4)
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/4220791c-fe32-40fb-841d-968013690f0a)
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/8f7bc39b-5a31-40b8-9139-ce88a9f40d75)

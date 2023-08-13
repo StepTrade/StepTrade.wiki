@@ -75,8 +75,8 @@ API ключ в API key и API секрет в Secret key. И нажмите н�
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/51814853-0798-4946-af92-251dfafe04fe)
 <br/>
 
-16. Вернитесь на страницу создания API-ключей на бирже.  
-В окне на котором отображаются созданные API-ключи, нажмите на "Подтверждаю".  
+16. Вернитесь на страницу биржи с созданными API-ключами.  
+Нажмите на "Подтверждаю".  
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/8def2d28-2825-4cc7-873a-f8aed31301da)  
 <br/>
 

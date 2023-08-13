@@ -220,7 +220,7 @@ P2P торговля — довольно безопасный инструме�
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/a985a8ba-7cbd-4888-9204-168bdd0a1786)  
 <br/>
 
-21. Подтвердите, что Вы действительно получили оплату.  
+21. Подтвердите, что Вы получили оплату в полном объёме.  
 Поставьте галочку в "Я подтверждаю полное получение платежа".  
 Нажмите на "Подтвердить".  
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/05547941-05d1-4e1b-bb28-8d38ae7f2349)  
@@ -234,8 +234,15 @@ P2P торговля — довольно безопасный инструме�
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/9c3b9716-6cfa-4d66-a028-31fee3bc522b)  
 *USDT будут отправлены покупателю автоматически.*
 
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/4304e1f4-32bb-484c-9b9d-f39d116b9565)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/b7077f83-ee46-48df-872b-7200122f73a4)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/4220791c-fe32-40fb-841d-968013690f0a)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/8f7bc39b-5a31-40b8-9139-ce88a9f40d75)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/cea22ed3-5131-4ad9-b857-f72f559638a7)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/0c099c15-674f-4e2b-b88d-4ed7d5b273f5)
+![image](https://github.com/StepTrade/StepTrade/assets/141227957/3c2aba1f-1e35-452e-8e3e-fc219a2e08a9)
 
-  
+ 
 
  
 

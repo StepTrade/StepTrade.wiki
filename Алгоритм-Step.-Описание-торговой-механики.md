@@ -15,6 +15,7 @@
 Ваш капитал 1 000$. Вы решили использовать торговую пару BTC/USD. На момент старта Bitcoin стоит 10 000. Таким образом, на половину капитала удастся купить 0.05 BTC. Вторую часть от капитала так и оставляем в USD. Средства распределены и готовы к торговле.  
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/acfd3a85-a042-4ebc-b14c-5f012d319ae6)  
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/82070d2e-e11f-4da9-a96f-aad60e87cfaf)
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/76ba5fd0-6903-494b-b366-ad07f67f271d)
 
 
   

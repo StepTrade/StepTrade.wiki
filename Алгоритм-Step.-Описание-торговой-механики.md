@@ -50,6 +50,7 @@ Bitcoin продолжает дешеветь и цена доходит до 9 
 
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/3af50812-ebd2-4a8e-a1bb-4555a011c487)
 
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/0c7b60ee-0abd-4f2a-83f6-36eb62cc23be)
 
 
 

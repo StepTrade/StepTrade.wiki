@@ -63,7 +63,9 @@ month_percent - заработанный процент от капитала з
 
 ## Устойчивость к рыночным условиям
 123  
-![image](https://github.com/StepTrade/StepTrade/assets/76446946/6948b36b-d794-4503-b10e-54fdc38d7b74)
-![image](https://github.com/StepTrade/StepTrade/assets/76446946/4e52f1bf-aa6c-4d2a-bb52-0d2a19ae63fa)
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/e3e3f353-60cb-490a-bc3f-bd6c7b2d3232) 
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/1f01c1d7-fc9f-4868-8478-e9b8829234dc)
+
+
 
 

@@ -51,7 +51,7 @@ up - количество совершенных продаж.
 down - количество совершенных покупок.  
 all - всего сделок за месяц.  
 month_percent - заработанный процент от капитала за текущий месяц.  
-![image](https://github.com/StepTrade/StepTrade/assets/76446946/c0a35551-e4df-407f-ba2d-cca23cb2fc72)  
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/64f9126f-fa67-4f76-aa77-8d3dd8b75df9)  
 
 Те же данные в виде столбчатой диаграммы.  
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/b21e315e-ded2-42c8-ae4e-33b12fa422e6)  

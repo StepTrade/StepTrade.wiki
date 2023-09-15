@@ -25,7 +25,7 @@
 Так как это безопасная стратегия, капитал распределяется на две равные части между ETH и USDT. Получится 10 ETH и 10 000 USDT.  
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/309458b8-6a32-49f3-aaf8-3e65fc530dd6)  
 <br/>  
-<br/>  
+
 
 ## Long стратегия
 123

@@ -118,7 +118,7 @@ API ключ в API key и API секрет в Secret key. И нажмите н�
 
 6. Готово! Срок действия API-ключа обновлён.  
 ![image](https://github.com/StepTrade/StepTrade/assets/141227957/0e4f4ac0-3849-47c1-80e6-6b055d156fa7)  
-***
+
 <br/> 
 <br/> 
 

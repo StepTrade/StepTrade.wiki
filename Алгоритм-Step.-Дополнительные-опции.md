@@ -7,7 +7,7 @@ Long-сквиз
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/72042c6c-e0e2-40bf-9eab-89e6d042df9f)
 
 Short-сквиз  
-![image](https://github.com/StepTrade/StepTrade/assets/76446946/463fbd01-fb70-45af-8e8e-2cfd8ff5580b)
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/6de56397-95ed-4094-b3c3-206743446839)
 
 
 

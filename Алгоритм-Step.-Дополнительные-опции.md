@@ -4,7 +4,7 @@
 Алгоритм Step по своей стандартной логике торгует "лесенкой", то есть алгоритм ожидает заранее определенного изменения цены и после совершает покупку или продажу. Однако на рынке часто бывают случаи, когда цена может совершать очень резкие импульсные движения. Например, Long-сквиз или Short-сквиз.  
 
 Long-сквиз  
-![image](https://github.com/StepTrade/StepTrade/assets/76446946/1c4d453c-3b19-4421-b1a5-90ab21e0522e)
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/72042c6c-e0e2-40bf-9eab-89e6d042df9f)
 
 Short-сквиз  
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/463fbd01-fb70-45af-8e8e-2cfd8ff5580b)

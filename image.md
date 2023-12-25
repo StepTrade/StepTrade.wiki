@@ -2,3 +2,7 @@
 
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/ee4868fc-e2fd-4e05-8144-64bfb7fcb1c8)
 
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/ca2c6e91-bfb5-48ce-a169-25ec4200f338)
+
+![image](https://github.com/StepTrade/StepTrade/assets/76446946/9913e5c3-e51a-46d7-b751-bd7fef9e74db)
+

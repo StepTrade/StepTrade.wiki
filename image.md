@@ -1,3 +1,7 @@
+
+<img width="596" height="292" alt="image" src="https://github.com/user-attachments/assets/e9600ae4-d941-4617-a3b4-b53f57ea9b94" />
+
+
 ![bybit_logo](https://github.com/StepTrade/StepTrade/assets/141227957/489f75fa-04ff-466f-ade8-bd33bf009bc2) 
 
 ![image](https://github.com/StepTrade/StepTrade/assets/76446946/f5edb8bc-173f-481e-873d-7ad61a9f1979)

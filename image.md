@@ -1,5 +1,5 @@
 
-<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/e9600ae4-d941-4617-a3b4-b53f57ea9b94" />
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/e9600ae4-d941-4617-a3b4-b53f57ea9b94" />
 
 
 ![bybit_logo](https://github.com/StepTrade/StepTrade/assets/141227957/489f75fa-04ff-466f-ade8-bd33bf009bc2) 

@@ -1,4 +1,7 @@
 
+<img width="1618" height="773" alt="Screenshot 2025-07-08 at 22 18 15" src="https://github.com/user-attachments/assets/e1bc4ac0-96dd-4d4c-9100-b30917176bd9" />
+
+
 <img width="611" height="1076" alt="image" src="https://github.com/user-attachments/assets/db333aa7-7f88-44aa-b8f5-a1954976422a" />
 
 
